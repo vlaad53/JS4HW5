@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Гра: Натисни правильну клавішу + Графік</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- PNotify -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@pnotify/core/dist/PNotify.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@pnotify/core/dist/BrightTheme.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@pnotify/core/dist/PNotify.js"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <h1>Гра: Натисни правильну клавішу</h1>
+
+  <div class="game-container">
+    <p>Натисни клавішу: <span id="key">?</span></p>
+    <button id="new-game">🔁 Нова гра</button>
+    <p><strong>Пояснення:</strong></p>
+    <ul>
+      <li>🟦 Поточна клавіша — літера, яку потрібно натиснути</li>
+      <li>🔁 Нова гра — почати знову</li>
+      <li>❌ Неправильна клавіша — отримаєш помилку</li>
+    </ul>
+  </div>
+
+  <div class="chart-container">
+    <h2>📊 Статистика продажів за місяць</h2>
+    <canvas id="sales-chart"></canvas>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
